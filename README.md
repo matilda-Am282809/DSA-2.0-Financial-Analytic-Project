@@ -59,6 +59,7 @@ Warehouse audit; ventilation, stacking, handling SOPs, CCTV in high shrinkage ar
 
 
 
+
 <img width="4160" height="3120" alt="IMG_20261202_154838_8" src="https://github.com/user-attachments/assets/85ae1120-4a29-49b0-93b4-6c9e8147b4d1" />
 
 
@@ -72,7 +73,11 @@ Warehouse audit; ventilation, stacking, handling SOPs, CCTV in high shrinkage ar
 
 
 
+
+
 <img width="2779" height="2008" alt="IMG_20261228_151229" src="https://github.com/user-attachments/assets/3983957b-18e2-47ef-8890-6c091dbeb798" />
+
+
 
 
 
@@ -85,7 +90,11 @@ Warehouse audit; ventilation, stacking, handling SOPs, CCTV in high shrinkage ar
 
 
 
+
+
 <img width="2636" height="1871" alt="IMG_20261228_154306" src="https://github.com/user-attachments/assets/56d14d7e-6063-4bda-ae02-18046998f06e" />
+
+
 
 
 
